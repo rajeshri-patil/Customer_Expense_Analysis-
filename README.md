@@ -86,7 +86,7 @@ Designed dashboard for business-focused insights
 
 📊 Dashboard Screenshot
 ## 📊 Dashboard Screenshot
-![Dashboard Screenshot](dashboard/customer_dashboard.png)
+![Dashboard Screenshot](customer_dashboard.png)
 
 📈 Summary Insights
 
